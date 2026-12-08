@@ -5,7 +5,7 @@ import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
-HERE = Path(file).resolve().parent
+HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "_core"))
 sys.path.insert(0, str(HERE))
 
